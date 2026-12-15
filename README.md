@@ -15,3 +15,5 @@ Follow the tutorial: **[GitHub for Beginners](https://sgallos.github.io/nru-ardu
 ## Credits
 
 Created by **Sebastian Gallo**, a computational neuroscientist who teaches and mentors the Miami Dade College Makers Club through **Open Circuit**. The **MDC Makers Club** students test every step and help make it better.
+
+Hi my name is Antonella and I'm learning GitHub!
